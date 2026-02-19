@@ -1,0 +1,42 @@
+DeviceID:
+{
+OBU = 00
+BRAKE = 01
+STEER = 02
+}
+
+OrderID:
+{
+stop = 01
+start = 02
+restart = 03
+
+brake_enable = 10
+steer_enable = 11
+
+brake_rdy = 20
+steer_rdy = 21
+ready_ack = 22
+
+
+prop_override = 30
+driving_mode = 31
+
+brake_set = 40
+brake_pos_set = 41
+brake_pos_real = 42
+
+steer_pos_set = 50
+steer_pos_real = 51
+
+accel_pedal = 60
+
+bouton_on_off = 71
+bouton_auto_manu = 72
+bouton_reverse = 73
+bouton_park = 74
+
+shutdown = 80
+ack_shutdown = 81
+
+}
